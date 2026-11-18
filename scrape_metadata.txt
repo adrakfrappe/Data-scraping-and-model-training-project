@@ -1,0 +1,4 @@
+https://www.scrapethissite.com/pages/forms/
+2026-11-19 00:09:14
+582
+['Team Name', 'Year', 'Wins', 'Losses', 'OT Losses', 'Win %', 'Goals For (GF)', 'Goals Against (GA)', '+ / -']
