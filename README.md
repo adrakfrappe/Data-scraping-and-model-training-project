@@ -104,7 +104,7 @@ Web scraping · Data cleaning · Missing-data handling · Exploratory data analy
 ## Authors
 This project was completed as a pair for the **Programming for AI** course by:
 
-- **Muhammad Sharjeel Zubairy**: [LinkedIn](https://www.linkedin.com/in/your-profile)
-- **Muaaz Imran**: [LinkedIn](https://www.linkedin.com/in/your-profile)
+- **Muhammad Sharjeel Zubairy**: [LinkedIn](https://www.linkedin.com/in/sharjeel-zubairy/)
+- **Muaaz Imran**: [LinkedIn](https://www.linkedin.com/in/muhammad-muaaz-imran-69637337a/)
 
 Repository: [github.com/adrakfrappe/pai-project](https://github.com/adrakfrappe/pai-project)
